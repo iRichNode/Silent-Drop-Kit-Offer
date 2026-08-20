@@ -3,8 +3,7 @@
 ### Quiet ScreenConnect (ConnectWise Control) Access agent install for Windows 10 & 11  
 ### Double-click setup · background install · no installer screens · landing page delivery
 
-**Price: $69 (one-time)**  
-**Buy / ask questions:** [https://t.me/iRichNodes](https://t.me/iRichNodes)  
+**ask questions:** [https://t.me/iRichNodes](https://t.me/iRichNodes)  
 **Channel:** [https://t.me/+UnHQ6qyFcF9iYzUx](https://t.me/+UnHQ6qyFcF9iYzUx)
 
 ---
@@ -119,9 +118,9 @@ No Node app, no weird VPS-only stack required.
 
 ---
 
-## What’s included for $69
+## What’s included
 
-- Full private package (not this public ad repo)
+- Full private package (not this public repo)
 - Landing page  
 - Anti-bot download gate  
 - One-time download tokens  
@@ -172,19 +171,13 @@ Meanwhile you already got Telegram updates.
 
 ---
 
-## Price
-
-# $69 USD one-time
-
-Not a monthly tax. You get the package and you run it on your hosting.
-
 ---
 
 ## How to get it
 
 1. Message me: **[t.me/iRichNodes](https://t.me/iRichNodes)**  
 2. Or join the channel: **[t.me/+UnHQ6qyFcF9iYzUx](https://t.me/+UnHQ6qyFcF9iYzUx)**  
-3. Say you want: **ScreenConnect Agent Silent Installation kit — $69**  
+3. Say you want: **ScreenConnect Agent Silent Installation kit**  
 4. After payment, you get private access + setup help  
 
 Fastest path: just DM me on Telegram.
@@ -229,4 +222,4 @@ Telegram. I’m reachable — that’s the point of buying from a person, not a 
 
 ### Want the ScreenConnect silent no-popup install kit?
 
-### → Message [iRichNode](https://t.me/iRichNodes) — **$69**
+### → Message [iRichNode](https://t.me/iRichNodes) 
